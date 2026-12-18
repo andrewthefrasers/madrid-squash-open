@@ -103,8 +103,17 @@
     }
     .nav-links a:hover { color: var(--white); background: rgba(255,255,255,.06); }
     .nav-cta { margin-left: 12px; }
+    /* Desktop: the language toggle sits in the nav bar after the CTA, so it never covers it */
+    @media (min-width:769px) { #lang-toggle { position: static; margin-left: 12px; flex-shrink: 0; } }
     #menu-toggle { display: none; flex-direction: column; gap: 5px; padding: 8px; }
     #menu-toggle span { display: block; width: 24px; height: 2px; background: var(--text); border-radius: 2px; }
+    /* Below 1240px the full link row (esp. in Spanish) no longer fits: use the menu button */
+    @media (min-width:769px) and (max-width:1240px) {
+      .nav-links, .nav-cta { display: none; }
+      #menu-toggle { display: flex; }
+      #navbar .container { width: 100%; }
+      #lang-toggle { margin-left: auto; margin-right: 12px; }
+    }
 
     /* ======= HERO ======= */
     #hero {
@@ -521,10 +530,6 @@
 <body>
 
 <!-- LANG TOGGLE -->
-<div id="lang-toggle">
-  <button class="lang-btn active" onclick="setLang('en')" id="btn-en"><span class="lang-flag">🇬🇧</span> EN</button>
-  <button class="lang-btn" onclick="setLang('es')" id="btn-es"><span class="lang-flag">🇪🇸</span> ES</button>
-</div>
 
 <!-- NAVBAR -->
 <nav id="navbar">
@@ -545,6 +550,10 @@
         <li><a href="#watch" data-en="Watch" data-es="Ver">Watch</a></li>
       </ul>
       <a href="/2026/" class="btn btn-accent nav-cta" data-en="2026 Results" data-es="Resultados 2026">2026 Results</a>
+      <div id="lang-toggle">
+        <button class="lang-btn active" onclick="setLang('en')" id="btn-en"><span class="lang-flag">🇬🇧</span> EN</button>
+        <button class="lang-btn" onclick="setLang('es')" id="btn-es"><span class="lang-flag">🇪🇸</span> ES</button>
+      </div>
       <button id="menu-toggle" onclick="document.getElementById('mobile-nav').classList.add('open')" aria-label="Menu">
         <span></span><span></span><span></span>
       </button>
