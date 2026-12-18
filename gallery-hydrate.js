@@ -118,7 +118,10 @@
 
   /* ---------- boot -------------------------------------------------------- */
   function boot() {
-    fetchJSON(URL_JSON).then(function (d) {
+    // A page can point the gallery at another file with data-src (e.g. the 2026 archive).
+    var root = document.getElementById("gallery-container");
+    var src = (root && root.getAttribute("data-src")) || URL_JSON;
+    fetchJSON(src).then(function (d) {
       photos = (d && d.photos) || [];
       render();
     }).catch(function (e) { console.error("[gallery] load failed", e); });

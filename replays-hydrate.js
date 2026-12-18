@@ -94,7 +94,10 @@
   }
 
   function boot() {
-    fetchJSON(URL_JSON).then(function (d) { render(d && d.videos); })
+    // A page can point the replays at another file with data-src (e.g. the 2026 archive).
+    var root = document.getElementById("replays-container");
+    var src = (root && root.getAttribute("data-src")) || URL_JSON;
+    fetchJSON(src).then(function (d) { render(d && d.videos); })
       .catch(function (e) { console.error("[replays] load failed", e); });
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
