@@ -43,6 +43,9 @@
         renderDrawSection(drawGrid, data.players);
         renderBracket(bracketEl, data.matches);
         bracketEl.scrollLeft = prevScrollLeft;
+        // Pages that hide the bracket until real data arrives (the 2026 archive)
+        const wrap = bracketEl.closest(".bracket-wrap[data-reveal-on-load]");
+        if (wrap) wrap.hidden = false;
 
         if (typeof setLang === "function" && typeof currentLang !== "undefined") {
           setLang(currentLang);
