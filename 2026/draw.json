@@ -1,0 +1,1658 @@
+{
+ "tournament": "Madrid Squash Open 2026",
+ "psa_tournament_id": 12524,
+ "source": "https://www.psasquashtour.com/tournament/madrid-squash-open-2026/",
+ "generated_at": "2026-12-18",
+ "players": [
+  {
+   "id": "p1",
+   "position": 1,
+   "seed": 1,
+   "category": "top_seed",
+   "full_name": "Henry Leung",
+   "display_name": "H. Leung",
+   "country_ioc": "HKG",
+   "country": "hk",
+   "ranking_at_entry": 54
+  },
+  {
+   "id": "p2",
+   "position": 2,
+   "seed": 2,
+   "category": "top_seed",
+   "full_name": "Iván Pérez",
+   "display_name": "I. Pérez",
+   "country_ioc": "ESP",
+   "country": "es",
+   "ranking_at_entry": 58
+  },
+  {
+   "id": "p3",
+   "position": 3,
+   "seed": 3,
+   "category": "top_seed",
+   "full_name": "Muhammad Asim Khan",
+   "display_name": "M. Asim Khan",
+   "country_ioc": "PAK",
+   "country": "pk",
+   "ranking_at_entry": 69
+  },
+  {
+   "id": "p4",
+   "position": 4,
+   "seed": 4,
+   "category": "top_seed",
+   "full_name": "Mohamed Nasser",
+   "display_name": "M. Nasser",
+   "country_ioc": "EGY",
+   "country": "eg",
+   "ranking_at_entry": 71
+  },
+  {
+   "id": "p5",
+   "position": 5,
+   "seed": 5,
+   "category": "top_seed",
+   "full_name": "Leandro Romiglio",
+   "display_name": "L. Romiglio",
+   "country_ioc": "ARG",
+   "country": "ar",
+   "ranking_at_entry": 73
+  },
+  {
+   "id": "p6",
+   "position": 6,
+   "seed": 6,
+   "category": "top_seed",
+   "full_name": "Yassin Elshafei",
+   "display_name": "Y. Elshafei",
+   "country_ioc": "EGY",
+   "country": "eg",
+   "ranking_at_entry": 77
+  },
+  {
+   "id": "p7",
+   "position": 7,
+   "seed": 7,
+   "category": "top_seed",
+   "full_name": "Matthew Lai",
+   "display_name": "M. Lai",
+   "country_ioc": "HKG",
+   "country": "hk",
+   "ranking_at_entry": 83
+  },
+  {
+   "id": "p8",
+   "position": 8,
+   "seed": 8,
+   "category": "top_seed",
+   "full_name": "Macéo Levy",
+   "display_name": "M. Levy",
+   "country_ioc": "FRA",
+   "country": "fr",
+   "ranking_at_entry": 90
+  },
+  {
+   "id": "p9",
+   "position": 9,
+   "seed": null,
+   "category": "seed_9_16",
+   "full_name": "Brice Nicolas",
+   "display_name": "B. Nicolas",
+   "country_ioc": "FRA",
+   "country": "fr",
+   "ranking_at_entry": 95
+  },
+  {
+   "id": "p10",
+   "position": 10,
+   "seed": null,
+   "category": "seed_9_16",
+   "full_name": "Salim Khan",
+   "display_name": "S. Khan",
+   "country_ioc": "USA",
+   "country": "us",
+   "ranking_at_entry": 108
+  },
+  {
+   "id": "p11",
+   "position": 11,
+   "seed": null,
+   "category": "seed_9_16",
+   "full_name": "Ibrahim Elkabbani",
+   "display_name": "I. Elkabbani",
+   "country_ioc": "EGY",
+   "country": "eg",
+   "ranking_at_entry": 110
+  },
+  {
+   "id": "p12",
+   "position": 12,
+   "seed": null,
+   "category": "seed_9_16",
+   "full_name": "Abdelrahman Nassar",
+   "display_name": "A. Nassar",
+   "country_ioc": "EGY",
+   "country": "eg",
+   "ranking_at_entry": 123
+  },
+  {
+   "id": "p13",
+   "position": 13,
+   "seed": null,
+   "category": "seed_9_16",
+   "full_name": "Will Salter",
+   "display_name": "W. Salter",
+   "country_ioc": "ENG",
+   "country": "gb-eng",
+   "ranking_at_entry": 151
+  },
+  {
+   "id": "p14",
+   "position": 14,
+   "seed": null,
+   "category": "seed_9_16",
+   "full_name": "Joshua Phinera",
+   "display_name": "J. Phinera",
+   "country_ioc": "FRA",
+   "country": "fr",
+   "ranking_at_entry": 152
+  },
+  {
+   "id": "p15",
+   "position": 15,
+   "seed": null,
+   "category": "seed_9_16",
+   "full_name": "Joeri Hapers",
+   "display_name": "J. Hapers",
+   "country_ioc": "BEL",
+   "country": "be",
+   "ranking_at_entry": 161
+  },
+  {
+   "id": "p16",
+   "position": 16,
+   "seed": null,
+   "category": "seed_9_16",
+   "full_name": "Jared Carter",
+   "display_name": "J. Carter",
+   "country_ioc": "ENG",
+   "country": "gb-eng",
+   "ranking_at_entry": 168
+  },
+  {
+   "id": "p17",
+   "position": 17,
+   "seed": null,
+   "category": "unseeded",
+   "full_name": "Yusuf Sheikh",
+   "display_name": "Y. Sheikh",
+   "country_ioc": "ENG",
+   "country": "gb-eng",
+   "ranking_at_entry": 178
+  },
+  {
+   "id": "p18",
+   "position": 18,
+   "seed": null,
+   "category": "unseeded",
+   "full_name": "Matteo Carrouget",
+   "display_name": "M. Carrouget",
+   "country_ioc": "FRA",
+   "country": "fr",
+   "ranking_at_entry": 187
+  },
+  {
+   "id": "p19",
+   "position": 19,
+   "seed": null,
+   "category": "unseeded",
+   "full_name": "Marek Panáček",
+   "display_name": "M. Panáček",
+   "country_ioc": "CZE",
+   "country": "cz",
+   "ranking_at_entry": 189
+  },
+  {
+   "id": "p20",
+   "position": 20,
+   "seed": null,
+   "category": "unseeded",
+   "full_name": "Elliott Morris Devred",
+   "display_name": "E. Morris Devred",
+   "country_ioc": "WAL",
+   "country": "gb-wls",
+   "ranking_at_entry": 200
+  },
+  {
+   "id": "p21",
+   "position": 21,
+   "seed": null,
+   "category": "unseeded",
+   "full_name": "Sergio García Pollán",
+   "display_name": "S. García",
+   "country_ioc": "ESP",
+   "country": "es",
+   "ranking_at_entry": 221
+  },
+  {
+   "id": "p22",
+   "position": 22,
+   "seed": null,
+   "category": "wildcard",
+   "full_name": "Cristian Romero",
+   "display_name": "C. Romero",
+   "country_ioc": "ESP",
+   "country": "es",
+   "ranking_at_entry": null
+  },
+  {
+   "id": "p23",
+   "position": 23,
+   "seed": null,
+   "category": "wildcard",
+   "full_name": "Ignacio Fajardo",
+   "display_name": "I. Fajardo",
+   "country_ioc": "ESP",
+   "country": "es",
+   "ranking_at_entry": null
+  },
+  {
+   "id": "p24",
+   "position": 24,
+   "seed": null,
+   "category": "wildcard",
+   "full_name": "Pascal Gomez",
+   "display_name": "P. Gomez",
+   "country_ioc": "ESP",
+   "country": "es",
+   "ranking_at_entry": null
+  }
+ ],
+ "matches": [
+  {
+   "id": "r1-m1",
+   "round": "r1",
+   "match_num": 1,
+   "status": "bye",
+   "meta": {
+    "text_en": "Bye",
+    "text_es": "Bye",
+    "scheduled": false
+   },
+   "player_top": {
+    "type": "player",
+    "id": "p1",
+    "seed": 1,
+    "country": "hk",
+    "display_name": "H. Leung",
+    "games_won": 0
+   },
+   "player_bottom": {
+    "type": "bye"
+   },
+   "result": {
+    "winner_id": "p1",
+    "games": []
+   }
+  },
+  {
+   "id": "r1-m2",
+   "round": "r1",
+   "match_num": 2,
+   "status": "completed",
+   "meta": {
+    "text_en": "Tue 23 Jun · 12:00",
+    "text_es": "Mar 23 Jun · 12:00",
+    "scheduled": false
+   },
+   "player_top": {
+    "type": "player",
+    "id": "p23",
+    "seed": null,
+    "country": "es",
+    "display_name": "I. Fajardo",
+    "games_won": 1
+   },
+   "player_bottom": {
+    "type": "player",
+    "id": "p12",
+    "seed": null,
+    "country": "eg",
+    "display_name": "A. Nassar",
+    "games_won": 3
+   },
+   "result": {
+    "winner_id": "p12",
+    "games": [
+     {
+      "num": 1,
+      "top_score": 5,
+      "bottom_score": 11
+     },
+     {
+      "num": 2,
+      "top_score": 13,
+      "bottom_score": 11
+     },
+     {
+      "num": 3,
+      "top_score": 7,
+      "bottom_score": 11
+     },
+     {
+      "num": 4,
+      "top_score": 4,
+      "bottom_score": 11
+     }
+    ]
+   }
+  },
+  {
+   "id": "r1-m3",
+   "round": "r1",
+   "match_num": 3,
+   "status": "completed",
+   "meta": {
+    "text_en": "Tue 23 Jun · 13:00",
+    "text_es": "Mar 23 Jun · 13:00",
+    "scheduled": false
+   },
+   "player_top": {
+    "type": "player",
+    "id": "p9",
+    "seed": null,
+    "country": "fr",
+    "display_name": "B. Nicolas",
+    "games_won": 0
+   },
+   "player_bottom": {
+    "type": "player",
+    "id": "p19",
+    "seed": null,
+    "country": "cz",
+    "display_name": "M. Panáček",
+    "games_won": 3
+   },
+   "result": {
+    "winner_id": "p19",
+    "games": [
+     {
+      "num": 1,
+      "top_score": 8,
+      "bottom_score": 11
+     },
+     {
+      "num": 2,
+      "top_score": 6,
+      "bottom_score": 11
+     },
+     {
+      "num": 3,
+      "top_score": 4,
+      "bottom_score": 11
+     }
+    ]
+   }
+  },
+  {
+   "id": "r1-m4",
+   "round": "r1",
+   "match_num": 4,
+   "status": "bye",
+   "meta": {
+    "text_en": "Bye",
+    "text_es": "Bye",
+    "scheduled": false
+   },
+   "player_top": {
+    "type": "player",
+    "id": "p6",
+    "seed": 6,
+    "country": "eg",
+    "display_name": "Y. Elshafei",
+    "games_won": 0
+   },
+   "player_bottom": {
+    "type": "bye"
+   },
+   "result": {
+    "winner_id": "p6",
+    "games": []
+   }
+  },
+  {
+   "id": "r1-m5",
+   "round": "r1",
+   "match_num": 5,
+   "status": "bye",
+   "meta": {
+    "text_en": "Bye",
+    "text_es": "Bye",
+    "scheduled": false
+   },
+   "player_top": {
+    "type": "player",
+    "id": "p7",
+    "seed": 7,
+    "country": "hk",
+    "display_name": "M. Lai",
+    "games_won": 0
+   },
+   "player_bottom": {
+    "type": "bye"
+   },
+   "result": {
+    "winner_id": "p7",
+    "games": []
+   }
+  },
+  {
+   "id": "r1-m6",
+   "round": "r1",
+   "match_num": 6,
+   "status": "completed",
+   "meta": {
+    "text_en": "Tue 23 Jun · 14:00",
+    "text_es": "Mar 23 Jun · 14:00",
+    "scheduled": false
+   },
+   "player_top": {
+    "type": "player",
+    "id": "p18",
+    "seed": null,
+    "country": "fr",
+    "display_name": "M. Carrouget",
+    "games_won": 2
+   },
+   "player_bottom": {
+    "type": "player",
+    "id": "p10",
+    "seed": null,
+    "country": "us",
+    "display_name": "S. Khan",
+    "games_won": 3
+   },
+   "result": {
+    "winner_id": "p10",
+    "games": [
+     {
+      "num": 1,
+      "top_score": 11,
+      "bottom_score": 6
+     },
+     {
+      "num": 2,
+      "top_score": 8,
+      "bottom_score": 11
+     },
+     {
+      "num": 3,
+      "top_score": 11,
+      "bottom_score": 13
+     },
+     {
+      "num": 4,
+      "top_score": 11,
+      "bottom_score": 7
+     },
+     {
+      "num": 5,
+      "top_score": 8,
+      "bottom_score": 11
+     }
+    ]
+   }
+  },
+  {
+   "id": "r1-m7",
+   "round": "r1",
+   "match_num": 7,
+   "status": "completed",
+   "meta": {
+    "text_en": "Tue 23 Jun · 15:00",
+    "text_es": "Mar 23 Jun · 15:00",
+    "scheduled": false
+   },
+   "player_top": {
+    "type": "player",
+    "id": "p13",
+    "seed": null,
+    "country": "gb-eng",
+    "display_name": "W. Salter",
+    "games_won": 3
+   },
+   "player_bottom": {
+    "type": "player",
+    "id": "p20",
+    "seed": null,
+    "country": "gb-wls",
+    "display_name": "E. Morris Devred",
+    "games_won": 1
+   },
+   "result": {
+    "winner_id": "p13",
+    "games": [
+     {
+      "num": 1,
+      "top_score": 11,
+      "bottom_score": 3
+     },
+     {
+      "num": 2,
+      "top_score": 10,
+      "bottom_score": 12
+     },
+     {
+      "num": 3,
+      "top_score": 11,
+      "bottom_score": 6
+     },
+     {
+      "num": 4,
+      "top_score": 11,
+      "bottom_score": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "r1-m8",
+   "round": "r1",
+   "match_num": 8,
+   "status": "bye",
+   "meta": {
+    "text_en": "Bye",
+    "text_es": "Bye",
+    "scheduled": false
+   },
+   "player_top": {
+    "type": "player",
+    "id": "p3",
+    "seed": 3,
+    "country": "pk",
+    "display_name": "M. Asim Khan",
+    "games_won": 0
+   },
+   "player_bottom": {
+    "type": "bye"
+   },
+   "result": {
+    "winner_id": "p3",
+    "games": []
+   }
+  },
+  {
+   "id": "r1-m9",
+   "round": "r1",
+   "match_num": 9,
+   "status": "bye",
+   "meta": {
+    "text_en": "Bye",
+    "text_es": "Bye",
+    "scheduled": false
+   },
+   "player_top": {
+    "type": "player",
+    "id": "p4",
+    "seed": 4,
+    "country": "eg",
+    "display_name": "M. Nasser",
+    "games_won": 0
+   },
+   "player_bottom": {
+    "type": "bye"
+   },
+   "result": {
+    "winner_id": "p4",
+    "games": []
+   }
+  },
+  {
+   "id": "r1-m10",
+   "round": "r1",
+   "match_num": 10,
+   "status": "completed",
+   "meta": {
+    "text_en": "Tue 23 Jun · 18:00",
+    "text_es": "Mar 23 Jun · 18:00",
+    "scheduled": false
+   },
+   "player_top": {
+    "type": "player",
+    "id": "p24",
+    "seed": null,
+    "country": "es",
+    "display_name": "P. Gomez",
+    "games_won": 2
+   },
+   "player_bottom": {
+    "type": "player",
+    "id": "p14",
+    "seed": null,
+    "country": "fr",
+    "display_name": "J. Phinera",
+    "games_won": 3
+   },
+   "result": {
+    "winner_id": "p14",
+    "games": [
+     {
+      "num": 1,
+      "top_score": 7,
+      "bottom_score": 11
+     },
+     {
+      "num": 2,
+      "top_score": 11,
+      "bottom_score": 8
+     },
+     {
+      "num": 3,
+      "top_score": 13,
+      "bottom_score": 11
+     },
+     {
+      "num": 4,
+      "top_score": 5,
+      "bottom_score": 11
+     },
+     {
+      "num": 5,
+      "top_score": 9,
+      "bottom_score": 11
+     }
+    ]
+   }
+  },
+  {
+   "id": "r1-m11",
+   "round": "r1",
+   "match_num": 11,
+   "status": "completed",
+   "meta": {
+    "text_en": "Tue 23 Jun · 19:00",
+    "text_es": "Mar 23 Jun · 19:00",
+    "scheduled": false
+   },
+   "player_top": {
+    "type": "player",
+    "id": "p11",
+    "seed": null,
+    "country": "eg",
+    "display_name": "I. Elkabbani",
+    "games_won": 0
+   },
+   "player_bottom": {
+    "type": "player",
+    "id": "p17",
+    "seed": null,
+    "country": "gb-eng",
+    "display_name": "Y. Sheikh",
+    "games_won": 3
+   },
+   "result": {
+    "winner_id": "p17",
+    "games": [
+     {
+      "num": 1,
+      "top_score": 5,
+      "bottom_score": 11
+     },
+     {
+      "num": 2,
+      "top_score": 6,
+      "bottom_score": 11
+     },
+     {
+      "num": 3,
+      "top_score": 5,
+      "bottom_score": 11
+     }
+    ]
+   }
+  },
+  {
+   "id": "r1-m12",
+   "round": "r1",
+   "match_num": 12,
+   "status": "bye",
+   "meta": {
+    "text_en": "Bye",
+    "text_es": "Bye",
+    "scheduled": false
+   },
+   "player_top": {
+    "type": "player",
+    "id": "p5",
+    "seed": 5,
+    "country": "ar",
+    "display_name": "L. Romiglio",
+    "games_won": 0
+   },
+   "player_bottom": {
+    "type": "bye"
+   },
+   "result": {
+    "winner_id": "p5",
+    "games": []
+   }
+  },
+  {
+   "id": "r1-m13",
+   "round": "r1",
+   "match_num": 13,
+   "status": "bye",
+   "meta": {
+    "text_en": "Bye",
+    "text_es": "Bye",
+    "scheduled": false
+   },
+   "player_top": {
+    "type": "player",
+    "id": "p8",
+    "seed": 8,
+    "country": "fr",
+    "display_name": "M. Levy",
+    "games_won": 0
+   },
+   "player_bottom": {
+    "type": "bye"
+   },
+   "result": {
+    "winner_id": "p8",
+    "games": []
+   }
+  },
+  {
+   "id": "r1-m14",
+   "round": "r1",
+   "match_num": 14,
+   "status": "completed",
+   "meta": {
+    "text_en": "Tue 23 Jun · 20:00",
+    "text_es": "Mar 23 Jun · 20:00",
+    "scheduled": false
+   },
+   "player_top": {
+    "type": "player",
+    "id": "p22",
+    "seed": null,
+    "country": "es",
+    "display_name": "C. Romero",
+    "games_won": 0
+   },
+   "player_bottom": {
+    "type": "player",
+    "id": "p16",
+    "seed": null,
+    "country": "gb-eng",
+    "display_name": "J. Carter",
+    "games_won": 3
+   },
+   "result": {
+    "winner_id": "p16",
+    "games": [
+     {
+      "num": 1,
+      "top_score": 7,
+      "bottom_score": 11
+     },
+     {
+      "num": 2,
+      "top_score": 6,
+      "bottom_score": 11
+     },
+     {
+      "num": 3,
+      "top_score": 7,
+      "bottom_score": 11
+     }
+    ]
+   }
+  },
+  {
+   "id": "r1-m15",
+   "round": "r1",
+   "match_num": 15,
+   "status": "completed",
+   "meta": {
+    "text_en": "Tue 23 Jun · 21:00",
+    "text_es": "Mar 23 Jun · 21:00",
+    "scheduled": false
+   },
+   "player_top": {
+    "type": "player",
+    "id": "p15",
+    "seed": null,
+    "country": "be",
+    "display_name": "J. Hapers",
+    "games_won": 0
+   },
+   "player_bottom": {
+    "type": "player",
+    "id": "p21",
+    "seed": null,
+    "country": "es",
+    "display_name": "S. García",
+    "games_won": 3
+   },
+   "result": {
+    "winner_id": "p21",
+    "games": [
+     {
+      "num": 1,
+      "top_score": 4,
+      "bottom_score": 11
+     },
+     {
+      "num": 2,
+      "top_score": 10,
+      "bottom_score": 12
+     },
+     {
+      "num": 3,
+      "top_score": 5,
+      "bottom_score": 11
+     }
+    ]
+   }
+  },
+  {
+   "id": "r1-m16",
+   "round": "r1",
+   "match_num": 16,
+   "status": "bye",
+   "meta": {
+    "text_en": "Bye",
+    "text_es": "Bye",
+    "scheduled": false
+   },
+   "player_top": {
+    "type": "player",
+    "id": "p2",
+    "seed": 2,
+    "country": "es",
+    "display_name": "I. Pérez",
+    "games_won": 0
+   },
+   "player_bottom": {
+    "type": "bye"
+   },
+   "result": {
+    "winner_id": "p2",
+    "games": []
+   }
+  },
+  {
+   "id": "r16-m1",
+   "round": "r16",
+   "match_num": 1,
+   "status": "completed",
+   "meta": {
+    "text_en": "Wed 24 Jun · 12:00",
+    "text_es": "Mié 24 Jun · 12:00",
+    "scheduled": false
+   },
+   "player_top": {
+    "type": "player",
+    "id": "p1",
+    "seed": 1,
+    "country": "hk",
+    "display_name": "H. Leung",
+    "games_won": 3
+   },
+   "player_bottom": {
+    "type": "player",
+    "id": "p12",
+    "seed": null,
+    "country": "eg",
+    "display_name": "A. Nassar",
+    "games_won": 0
+   },
+   "result": {
+    "winner_id": "p1",
+    "games": [
+     {
+      "num": 1,
+      "top_score": 11,
+      "bottom_score": 8
+     },
+     {
+      "num": 2,
+      "top_score": 11,
+      "bottom_score": 1
+     },
+     {
+      "num": 3,
+      "top_score": 11,
+      "bottom_score": 8
+     }
+    ]
+   }
+  },
+  {
+   "id": "r16-m2",
+   "round": "r16",
+   "match_num": 2,
+   "status": "completed",
+   "meta": {
+    "text_en": "Wed 24 Jun · 13:00",
+    "text_es": "Mié 24 Jun · 13:00",
+    "scheduled": false
+   },
+   "player_top": {
+    "type": "player",
+    "id": "p19",
+    "seed": null,
+    "country": "cz",
+    "display_name": "M. Panáček",
+    "games_won": 3
+   },
+   "player_bottom": {
+    "type": "player",
+    "id": "p6",
+    "seed": 6,
+    "country": "eg",
+    "display_name": "Y. Elshafei",
+    "games_won": 0
+   },
+   "result": {
+    "winner_id": "p19",
+    "games": [
+     {
+      "num": 1,
+      "top_score": 11,
+      "bottom_score": 9
+     },
+     {
+      "num": 2,
+      "top_score": 11,
+      "bottom_score": 5
+     },
+     {
+      "num": 3,
+      "top_score": 11,
+      "bottom_score": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "r16-m3",
+   "round": "r16",
+   "match_num": 3,
+   "status": "completed",
+   "meta": {
+    "text_en": "Wed 24 Jun · 14:00",
+    "text_es": "Mié 24 Jun · 14:00",
+    "scheduled": false
+   },
+   "player_top": {
+    "type": "player",
+    "id": "p7",
+    "seed": 7,
+    "country": "hk",
+    "display_name": "M. Lai",
+    "games_won": 3
+   },
+   "player_bottom": {
+    "type": "player",
+    "id": "p10",
+    "seed": null,
+    "country": "us",
+    "display_name": "S. Khan",
+    "games_won": 1
+   },
+   "result": {
+    "winner_id": "p7",
+    "games": [
+     {
+      "num": 1,
+      "top_score": 11,
+      "bottom_score": 5
+     },
+     {
+      "num": 2,
+      "top_score": 11,
+      "bottom_score": 8
+     },
+     {
+      "num": 3,
+      "top_score": 7,
+      "bottom_score": 11
+     },
+     {
+      "num": 4,
+      "top_score": 11,
+      "bottom_score": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "r16-m4",
+   "round": "r16",
+   "match_num": 4,
+   "status": "completed",
+   "meta": {
+    "text_en": "Wed 24 Jun · 15:00",
+    "text_es": "Mié 24 Jun · 15:00",
+    "scheduled": false
+   },
+   "player_top": {
+    "type": "player",
+    "id": "p13",
+    "seed": null,
+    "country": "gb-eng",
+    "display_name": "W. Salter",
+    "games_won": 3
+   },
+   "player_bottom": {
+    "type": "player",
+    "id": "p3",
+    "seed": 3,
+    "country": "pk",
+    "display_name": "M. Asim Khan",
+    "games_won": 0
+   },
+   "result": {
+    "winner_id": "p13",
+    "games": [
+     {
+      "num": 1,
+      "top_score": 11,
+      "bottom_score": 9
+     },
+     {
+      "num": 2,
+      "top_score": 11,
+      "bottom_score": 5
+     },
+     {
+      "num": 3,
+      "top_score": 11,
+      "bottom_score": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "r16-m5",
+   "round": "r16",
+   "match_num": 5,
+   "status": "completed",
+   "meta": {
+    "text_en": "Wed 24 Jun · 18:00",
+    "text_es": "Mié 24 Jun · 18:00",
+    "scheduled": false
+   },
+   "player_top": {
+    "type": "player",
+    "id": "p4",
+    "seed": 4,
+    "country": "eg",
+    "display_name": "M. Nasser",
+    "games_won": 3
+   },
+   "player_bottom": {
+    "type": "player",
+    "id": "p14",
+    "seed": null,
+    "country": "fr",
+    "display_name": "J. Phinera",
+    "games_won": 1
+   },
+   "result": {
+    "winner_id": "p4",
+    "games": [
+     {
+      "num": 1,
+      "top_score": 11,
+      "bottom_score": 8
+     },
+     {
+      "num": 2,
+      "top_score": 10,
+      "bottom_score": 12
+     },
+     {
+      "num": 3,
+      "top_score": 11,
+      "bottom_score": 4
+     },
+     {
+      "num": 4,
+      "top_score": 11,
+      "bottom_score": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "r16-m6",
+   "round": "r16",
+   "match_num": 6,
+   "status": "completed",
+   "meta": {
+    "text_en": "Wed 24 Jun · 19:00",
+    "text_es": "Mié 24 Jun · 19:00",
+    "scheduled": false
+   },
+   "player_top": {
+    "type": "player",
+    "id": "p17",
+    "seed": null,
+    "country": "gb-eng",
+    "display_name": "Y. Sheikh",
+    "games_won": 1
+   },
+   "player_bottom": {
+    "type": "player",
+    "id": "p5",
+    "seed": 5,
+    "country": "ar",
+    "display_name": "L. Romiglio",
+    "games_won": 3
+   },
+   "result": {
+    "winner_id": "p5",
+    "games": [
+     {
+      "num": 1,
+      "top_score": 11,
+      "bottom_score": 9
+     },
+     {
+      "num": 2,
+      "top_score": 2,
+      "bottom_score": 11
+     },
+     {
+      "num": 3,
+      "top_score": 11,
+      "bottom_score": 13
+     },
+     {
+      "num": 4,
+      "top_score": 5,
+      "bottom_score": 11
+     }
+    ]
+   }
+  },
+  {
+   "id": "r16-m7",
+   "round": "r16",
+   "match_num": 7,
+   "status": "completed",
+   "meta": {
+    "text_en": "Wed 24 Jun · 20:00",
+    "text_es": "Mié 24 Jun · 20:00",
+    "scheduled": false
+   },
+   "player_top": {
+    "type": "player",
+    "id": "p8",
+    "seed": 8,
+    "country": "fr",
+    "display_name": "M. Levy",
+    "games_won": 3
+   },
+   "player_bottom": {
+    "type": "player",
+    "id": "p16",
+    "seed": null,
+    "country": "gb-eng",
+    "display_name": "J. Carter",
+    "games_won": 1
+   },
+   "result": {
+    "winner_id": "p8",
+    "games": [
+     {
+      "num": 1,
+      "top_score": 11,
+      "bottom_score": 8
+     },
+     {
+      "num": 2,
+      "top_score": 8,
+      "bottom_score": 11
+     },
+     {
+      "num": 3,
+      "top_score": 12,
+      "bottom_score": 10
+     },
+     {
+      "num": 4,
+      "top_score": 11,
+      "bottom_score": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "r16-m8",
+   "round": "r16",
+   "match_num": 8,
+   "status": "completed",
+   "meta": {
+    "text_en": "Wed 24 Jun · 21:00",
+    "text_es": "Mié 24 Jun · 21:00",
+    "scheduled": false
+   },
+   "player_top": {
+    "type": "player",
+    "id": "p21",
+    "seed": null,
+    "country": "es",
+    "display_name": "S. García",
+    "games_won": 3
+   },
+   "player_bottom": {
+    "type": "player",
+    "id": "p2",
+    "seed": 2,
+    "country": "es",
+    "display_name": "I. Pérez",
+    "games_won": 1
+   },
+   "result": {
+    "winner_id": "p21",
+    "games": [
+     {
+      "num": 1,
+      "top_score": 10,
+      "bottom_score": 12
+     },
+     {
+      "num": 2,
+      "top_score": 11,
+      "bottom_score": 3
+     },
+     {
+      "num": 3,
+      "top_score": 11,
+      "bottom_score": 6
+     },
+     {
+      "num": 4,
+      "top_score": 11,
+      "bottom_score": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "qf-m1",
+   "round": "qf",
+   "match_num": 1,
+   "status": "completed",
+   "meta": {
+    "text_en": "Thu 25 Jun · 18:00",
+    "text_es": "Jue 25 Jun · 18:00",
+    "scheduled": false
+   },
+   "player_top": {
+    "type": "player",
+    "id": "p1",
+    "seed": 1,
+    "country": "hk",
+    "display_name": "H. Leung",
+    "games_won": 2
+   },
+   "player_bottom": {
+    "type": "player",
+    "id": "p19",
+    "seed": null,
+    "country": "cz",
+    "display_name": "M. Panáček",
+    "games_won": 3
+   },
+   "result": {
+    "winner_id": "p19",
+    "games": [
+     {
+      "num": 1,
+      "top_score": 11,
+      "bottom_score": 8
+     },
+     {
+      "num": 2,
+      "top_score": 11,
+      "bottom_score": 7
+     },
+     {
+      "num": 3,
+      "top_score": 5,
+      "bottom_score": 11
+     },
+     {
+      "num": 4,
+      "top_score": 8,
+      "bottom_score": 11
+     },
+     {
+      "num": 5,
+      "top_score": 8,
+      "bottom_score": 11
+     }
+    ]
+   }
+  },
+  {
+   "id": "qf-m2",
+   "round": "qf",
+   "match_num": 2,
+   "status": "completed",
+   "meta": {
+    "text_en": "Thu 25 Jun",
+    "text_es": "Jue 25 Jun",
+    "scheduled": false
+   },
+   "player_top": {
+    "type": "player",
+    "id": "p7",
+    "seed": 7,
+    "country": "hk",
+    "display_name": "M. Lai",
+    "games_won": 1
+   },
+   "player_bottom": {
+    "type": "player",
+    "id": "p13",
+    "seed": null,
+    "country": "gb-eng",
+    "display_name": "W. Salter",
+    "games_won": 3
+   },
+   "result": {
+    "winner_id": "p13",
+    "games": [
+     {
+      "num": 1,
+      "top_score": 7,
+      "bottom_score": 11
+     },
+     {
+      "num": 2,
+      "top_score": 11,
+      "bottom_score": 4
+     },
+     {
+      "num": 3,
+      "top_score": 8,
+      "bottom_score": 11
+     },
+     {
+      "num": 4,
+      "top_score": 5,
+      "bottom_score": 11
+     }
+    ]
+   }
+  },
+  {
+   "id": "qf-m3",
+   "round": "qf",
+   "match_num": 3,
+   "status": "completed",
+   "meta": {
+    "text_en": "Thu 25 Jun · 20:00",
+    "text_es": "Jue 25 Jun · 20:00",
+    "scheduled": false
+   },
+   "player_top": {
+    "type": "player",
+    "id": "p4",
+    "seed": 4,
+    "country": "eg",
+    "display_name": "M. Nasser",
+    "games_won": 1
+   },
+   "player_bottom": {
+    "type": "player",
+    "id": "p5",
+    "seed": 5,
+    "country": "ar",
+    "display_name": "L. Romiglio",
+    "games_won": 3
+   },
+   "result": {
+    "winner_id": "p5",
+    "games": [
+     {
+      "num": 1,
+      "top_score": 11,
+      "bottom_score": 7
+     },
+     {
+      "num": 2,
+      "top_score": 3,
+      "bottom_score": 11
+     },
+     {
+      "num": 3,
+      "top_score": 3,
+      "bottom_score": 11
+     },
+     {
+      "num": 4,
+      "top_score": 6,
+      "bottom_score": 11
+     }
+    ]
+   }
+  },
+  {
+   "id": "qf-m4",
+   "round": "qf",
+   "match_num": 4,
+   "status": "completed",
+   "meta": {
+    "text_en": "Thu 25 Jun",
+    "text_es": "Jue 25 Jun",
+    "scheduled": false
+   },
+   "player_top": {
+    "type": "player",
+    "id": "p8",
+    "seed": 8,
+    "country": "fr",
+    "display_name": "M. Levy",
+    "games_won": 1
+   },
+   "player_bottom": {
+    "type": "player",
+    "id": "p21",
+    "seed": null,
+    "country": "es",
+    "display_name": "S. García",
+    "games_won": 3
+   },
+   "result": {
+    "winner_id": "p21",
+    "games": [
+     {
+      "num": 1,
+      "top_score": 6,
+      "bottom_score": 11
+     },
+     {
+      "num": 2,
+      "top_score": 6,
+      "bottom_score": 11
+     },
+     {
+      "num": 3,
+      "top_score": 11,
+      "bottom_score": 4
+     },
+     {
+      "num": 4,
+      "top_score": 6,
+      "bottom_score": 11
+     }
+    ]
+   }
+  },
+  {
+   "id": "sf-m1",
+   "round": "sf",
+   "match_num": 1,
+   "status": "completed",
+   "meta": {
+    "text_en": "Fri 26 Jun · 20:00",
+    "text_es": "Vie 26 Jun · 20:00",
+    "scheduled": false
+   },
+   "player_top": {
+    "type": "player",
+    "id": "p19",
+    "seed": null,
+    "country": "cz",
+    "display_name": "M. Panáček",
+    "games_won": 3
+   },
+   "player_bottom": {
+    "type": "player",
+    "id": "p13",
+    "seed": null,
+    "country": "gb-eng",
+    "display_name": "W. Salter",
+    "games_won": 0
+   },
+   "result": {
+    "winner_id": "p19",
+    "games": [
+     {
+      "num": 1,
+      "top_score": 11,
+      "bottom_score": 4
+     },
+     {
+      "num": 2,
+      "top_score": 11,
+      "bottom_score": 7
+     },
+     {
+      "num": 3,
+      "top_score": 11,
+      "bottom_score": 8
+     }
+    ]
+   }
+  },
+  {
+   "id": "sf-m2",
+   "round": "sf",
+   "match_num": 2,
+   "status": "completed",
+   "meta": {
+    "text_en": "Fri 26 Jun · 21:00",
+    "text_es": "Vie 26 Jun · 21:00",
+    "scheduled": false
+   },
+   "player_top": {
+    "type": "player",
+    "id": "p5",
+    "seed": 5,
+    "country": "ar",
+    "display_name": "L. Romiglio",
+    "games_won": 3
+   },
+   "player_bottom": {
+    "type": "player",
+    "id": "p21",
+    "seed": null,
+    "country": "es",
+    "display_name": "S. García",
+    "games_won": 2
+   },
+   "result": {
+    "winner_id": "p5",
+    "games": [
+     {
+      "num": 1,
+      "top_score": 11,
+      "bottom_score": 8
+     },
+     {
+      "num": 2,
+      "top_score": 13,
+      "bottom_score": 15
+     },
+     {
+      "num": 3,
+      "top_score": 5,
+      "bottom_score": 11
+     },
+     {
+      "num": 4,
+      "top_score": 11,
+      "bottom_score": 9
+     },
+     {
+      "num": 5,
+      "top_score": 11,
+      "bottom_score": 9
+     }
+    ]
+   }
+  },
+  {
+   "id": "f-m1",
+   "round": "f",
+   "match_num": 1,
+   "status": "completed",
+   "meta": {
+    "text_en": "Sat 27 Jun · 21:00",
+    "text_es": "Sáb 27 Jun · 21:00",
+    "scheduled": false
+   },
+   "player_top": {
+    "type": "player",
+    "id": "p19",
+    "seed": null,
+    "country": "cz",
+    "display_name": "M. Panáček",
+    "games_won": 1
+   },
+   "player_bottom": {
+    "type": "player",
+    "id": "p5",
+    "seed": 5,
+    "country": "ar",
+    "display_name": "L. Romiglio",
+    "games_won": 3
+   },
+   "result": {
+    "winner_id": "p5",
+    "games": [
+     {
+      "num": 1,
+      "top_score": 11,
+      "bottom_score": 9
+     },
+     {
+      "num": 2,
+      "top_score": 7,
+      "bottom_score": 11
+     },
+     {
+      "num": 3,
+      "top_score": 16,
+      "bottom_score": 18
+     },
+     {
+      "num": 4,
+      "top_score": 9,
+      "bottom_score": 11
+     }
+    ]
+   }
+  }
+ ]
+}
