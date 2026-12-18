@@ -4,7 +4,7 @@
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Madrid Squash Open 2026 | Results &amp; Archive</title>
-  <meta name="description" content="Madrid Squash Open 2026 archive: PSA 15K Challenger, 23–27 June 2026, Polideportivo de la Luz, Tres Cantos. Champion: Leandro Romiglio. Results, news, photos and replays."/>
+  <meta name="description" content="Madrid Squash Open 2026 archive: PSA 15K Challenger, 23–27 June 2026, Club de Squash Tres Cantos, Tres Cantos. Champion: Leandro Romiglio. Results, news, photos and replays."/>
   <link rel="canonical" href="https://madridsquashopen.com/2026/"/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
@@ -111,8 +111,17 @@
     }
     .nav-links a:hover { color: var(--white); background: rgba(255,255,255,.06); }
     .nav-cta { margin-left: 12px; }
+    /* Desktop: the language toggle sits in the nav bar after the CTA, so it never covers it */
+    @media (min-width:769px) { #lang-toggle { position: static; margin-left: 12px; flex-shrink: 0; } }
     #menu-toggle { display: none; flex-direction: column; gap: 5px; padding: 8px; }
     #menu-toggle span { display: block; width: 24px; height: 2px; background: var(--text); border-radius: 2px; }
+    /* Below 1240px the full link row (esp. in Spanish) no longer fits: use the menu button */
+    @media (min-width:769px) and (max-width:1240px) {
+      .nav-links, .nav-cta { display: none; }
+      #menu-toggle { display: flex; }
+      #navbar .container { width: 100%; }
+      #lang-toggle { margin-left: auto; margin-right: 12px; }
+    }
 
     /* ======= HERO ======= */
     #hero {
@@ -522,10 +531,6 @@
 <body>
 
 <!-- LANG TOGGLE -->
-<div id="lang-toggle">
-  <button class="lang-btn active" onclick="setLang('en')" id="btn-en"><span class="lang-flag">🇬🇧</span> EN</button>
-  <button class="lang-btn" onclick="setLang('es')" id="btn-es"><span class="lang-flag">🇪🇸</span> ES</button>
-</div>
 
 <!-- NAVBAR -->
 <nav id="navbar">
@@ -543,6 +548,10 @@
         <li><a href="#watch" data-en="Watch" data-es="Ver">Watch</a></li>
       </ul>
       <a href="/" class="btn btn-accent nav-cta" data-en="2027 Edition →" data-es="Edición 2027 →">2027 Edition →</a>
+      <div id="lang-toggle">
+        <button class="lang-btn active" onclick="setLang('en')" id="btn-en"><span class="lang-flag">🇬🇧</span> EN</button>
+        <button class="lang-btn" onclick="setLang('es')" id="btn-es"><span class="lang-flag">🇪🇸</span> ES</button>
+      </div>
       <button id="menu-toggle" onclick="document.getElementById('mobile-nav').classList.add('open')" aria-label="Menu">
         <span></span><span></span><span></span>
       </button>
@@ -592,7 +601,7 @@
       <div class="hero-meta-sep"></div>
       <div class="hero-meta-item">
         <span class="meta-label" data-en="Venue" data-es="Sede">Venue</span>
-        <span class="meta-value">Polideportivo de la Luz</span>
+        <span class="meta-value">Club de Squash Tres Cantos</span>
       </div>
     </div>
     <div class="champion-card">
@@ -620,7 +629,7 @@
     </div>
     <div class="info-band-item">
       <div class="info-band-icon"><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg></div>
-      <div><span class="info-band-label" data-en="Venue" data-es="Sede">Venue</span><span class="info-band-value">Polideportivo de la Luz</span></div>
+      <div><span class="info-band-label" data-en="Venue" data-es="Sede">Venue</span><span class="info-band-value">Club de Squash Tres Cantos</span></div>
     </div>
     <div class="info-band-item">
       <div class="info-band-icon"><svg viewBox="0 0 24 24"><path d="M11.8 10.9c-2.27-.59-3-1.2-3-2.15 0-1.09 1.01-1.85 2.7-1.85 1.78 0 2.44.85 2.5 2.1h2.21c-.07-1.72-1.12-3.3-3.21-3.81V3h-3v2.16c-1.94.42-3.5 1.68-3.5 3.61 0 2.31 1.91 3.46 4.7 4.13 2.5.6 3 1.48 3 2.41 0 .69-.49 1.79-2.7 1.79-2.06 0-2.87-.92-2.98-2.1h-2.2c.12 2.19 1.76 3.42 3.68 3.83V21h3v-2.15c1.95-.37 3.5-1.5 3.5-3.55 0-2.84-2.43-3.81-4.7-4.4z"/></svg></div>
@@ -648,7 +657,7 @@
            data-es="Sé testigo de la velocidad, potencia y habilidad de los mejores jugadores de squash del mundo. Con el apoyo de la &lt;strong&gt;Comunidad de Madrid&lt;/strong&gt;, el &lt;strong&gt;Ayuntamiento de Madrid&lt;/strong&gt; y el &lt;strong&gt;Ayuntamiento de Tres Cantos&lt;/strong&gt;, este evento marca un hito para el squash en España.">
           Witness the speed, power and skill of the world's best squash players up close. With the support of the <strong>Comunidad de Madrid</strong>, <strong>Ayuntamiento de Madrid</strong> and <strong>Ayuntamiento de Tres Cantos</strong>, this event marks a landmark moment for squash in Spain.
         </p>
-        <p data-en="The 2026 edition was played from 23 to 27 June at the Polideportivo de la Luz. &lt;strong&gt;Leandro Romiglio&lt;/strong&gt; (ARG) won the title, beating Marek Panáček (CZE) 3-1 in the final. All matches were streamed live and free on YouTube." data-es="La edición 2026 se disputó del 23 al 27 de junio en el Polideportivo de la Luz. &lt;strong&gt;Leandro Romiglio&lt;/strong&gt; (ARG) ganó el título al vencer a Marek Panáček (CZE) por 3-1 en la final. Todos los partidos se emitieron en directo y gratis en YouTube.">The 2026 edition was played from 23 to 27 June at the Polideportivo de la Luz. <strong>Leandro Romiglio</strong> (ARG) won the title, beating Marek Panáček (CZE) 3-1 in the final. All matches were streamed live and free on YouTube.
+        <p data-en="The 2026 edition was played from 23 to 27 June in Tres Cantos. &lt;strong&gt;Leandro Romiglio&lt;/strong&gt; (ARG) won the title, beating Marek Panáček (CZE) 3-1 in the final. All matches were streamed live and free on YouTube." data-es="La edición 2026 se disputó del 23 al 27 de junio en Tres Cantos. &lt;strong&gt;Leandro Romiglio&lt;/strong&gt; (ARG) ganó el título al vencer a Marek Panáček (CZE) por 3-1 en la final. Todos los partidos se emitieron en directo y gratis en YouTube.">The 2026 edition was played from 23 to 27 June in Tres Cantos. <strong>Leandro Romiglio</strong> (ARG) won the title, beating Marek Panáček (CZE) 3-1 in the final. All matches were streamed live and free on YouTube.
         </p>
         <div class="about-stats">
           <div class="stat-card"><div class="stat-num">24</div><div class="stat-desc" data-en="Players Main Draw" data-es="Jugadores Cuadro">Players Main Draw</div></div>
@@ -1052,7 +1061,7 @@
         <div class="footer-logo">
           <img src="/images/partners/Madrid-Squash-Open-blanco.png" alt="Madrid Squash Open logo" height="44">
         </div>
-        <p data-en="Archive of the 2026 edition: PSA Challenger 15K, 23–27 June 2026, Polideportivo de la Luz, Tres Cantos." data-es="Archivo de la edición 2026: PSA Challenger 15K, 23–27 de junio de 2026, Polideportivo de la Luz, Tres Cantos.">Archive of the 2026 edition: PSA Challenger 15K, 23–27 June 2026, Polideportivo de la Luz, Tres Cantos.</p>
+        <p data-en="Archive of the 2026 edition: PSA Challenger 15K, 23–27 June 2026, Tres Cantos (Madrid)." data-es="Archivo de la edición 2026: PSA Challenger 15K, 23–27 de junio de 2026, Tres Cantos (Madrid).">Archive of the 2026 edition: PSA Challenger 15K, 23–27 June 2026, Tres Cantos (Madrid).</p>
         <div class="footer-social">
           <a href="https://www.instagram.com/madridsquashopen/" target="_blank" class="social-btn" aria-label="Instagram">
             <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
