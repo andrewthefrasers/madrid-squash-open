@@ -296,7 +296,8 @@
 
     /* ======= DRAW PLACEHOLDER ======= */
     .draw-placeholder { max-width: 720px; margin: 8px auto 0; text-align: center; padding: 48px 32px; background: var(--navy2); border: 1px dashed rgba(0,168,232,.35); border-radius: 3px; }
-    .draw-placeholder-icon { font-size: 2.4rem; line-height: 1; margin-bottom: 14px; }
+    .draw-placeholder-icon { line-height: 0; margin-bottom: 14px; }
+    .draw-placeholder-icon svg { display: inline-block; filter: drop-shadow(0 4px 10px rgba(0,0,0,.35)); }
     .draw-placeholder h3 { font-family: "Bebas Neue", sans-serif; font-size: clamp(1.8rem, 4vw, 2.6rem); color: var(--white); line-height: 1; margin-bottom: 14px; }
     .draw-placeholder p { color: var(--muted); margin-bottom: 22px; }
     .schedule-intro { color: var(--muted); margin-bottom: 22px; }
@@ -814,7 +815,20 @@
     <h2 class="section-title" data-en="Players &amp; Draw" data-es="Jugadores y Cuadro">Players &amp; Draw</h2>
     <!-- 2027 draw placeholder. The 2026 draw and bracket live at /2026/. -->
     <div class="draw-placeholder">
-      <div class="draw-placeholder-icon" aria-hidden="true">🎾</div>
+      <div class="draw-placeholder-icon" aria-hidden="true">
+        <!-- White squash ball with a single dot (glass-court ball) -->
+        <svg viewBox="0 0 48 48" width="44" height="44">
+          <defs>
+            <radialGradient id="squash-ball-shade" cx="38%" cy="34%" r="70%">
+              <stop offset="0%" stop-color="#ffffff"/>
+              <stop offset="70%" stop-color="#e9eef2"/>
+              <stop offset="100%" stop-color="#c3ced8"/>
+            </radialGradient>
+          </defs>
+          <circle cx="24" cy="24" r="21" fill="url(#squash-ball-shade)"/>
+          <circle cx="30" cy="17" r="3.4" fill="var(--gold)"/>
+        </svg>
+      </div>
       <h3 data-en="Draw Published in March" data-es="Cuadro Disponible en Marzo">Draw Published in March</h3>
       <p data-en="The player list and draw for 2027 will be published here once PSA entries close, expected in early March 2027." data-es="La lista de jugadores y el cuadro de 2027 se publicarán aquí cuando se cierren las inscripciones de la PSA, previsiblemente a principios de marzo de 2027.">The player list and draw for 2027 will be published here once PSA entries close, expected in early March 2027.</p>
       <a href="/2026/#draw" class="btn btn-outline" data-en="See the 2026 Results" data-es="Ver los Resultados de 2026">See the 2026 Results</a>
