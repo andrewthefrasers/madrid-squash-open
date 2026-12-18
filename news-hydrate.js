@@ -81,7 +81,10 @@
       .then(function (r) { if (!r.ok) throw new Error(url + " " + r.status); return r.json(); });
   }
   function load() {
-    return fetchJSON(MANIFEST_URL).then(function (m) {
+    // A page can use another manifest with data-manifest (e.g. the 2026 archive).
+    var root = document.getElementById("news-container");
+    var manifest = (root && root.getAttribute("data-manifest")) || MANIFEST_URL;
+    return fetchJSON(manifest).then(function (m) {
       var slugs = (m && m.articles) || [];
       return Promise.all(slugs.map(function (slug) {
         return fetchJSON(ARTICLE_URL(slug)).catch(function () { return null; });

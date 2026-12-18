@@ -10,11 +10,14 @@
  * On fetch failure the existing static markup remains untouched.
  * ============================================================================ */
 (function () {
-  const DRAW_ENDPOINT = "/api/draw";
-  const POLL_INTERVAL_MS = 30000; // 30s — live score refresh
   const drawGrid = document.getElementById("draw-men");
   const bracketEl = document.getElementById("bracket");
   if (!drawGrid || !bracketEl) return;
+  // A page can read another source with data-endpoint on #bracket
+  // (e.g. the 2026 archive). Static .json sources are loaded once, not polled.
+  const DRAW_ENDPOINT = bracketEl.getAttribute("data-endpoint") || "/api/draw";
+  const IS_STATIC = /\.json$/.test(DRAW_ENDPOINT);
+  const POLL_INTERVAL_MS = 30000; // 30s — live score refresh
 
   let lastGeneratedAt = null;
   let pollHandle = null;
@@ -55,11 +58,11 @@
   hydrate();
 
   // Poll every 30s while the tab is visible. Skip while hidden to save bandwidth and PSA calls.
-  function startPolling() { if (!pollHandle) pollHandle = setInterval(hydrate, POLL_INTERVAL_MS); }
+  function startPolling() { if (!IS_STATIC && !pollHandle) pollHandle = setInterval(hydrate, POLL_INTERVAL_MS); }
   function stopPolling()  { if (pollHandle) { clearInterval(pollHandle); pollHandle = null; } }
   document.addEventListener("visibilitychange", () => {
     if (document.hidden) stopPolling();
-    else { hydrate(); startPolling(); }
+    else if (!IS_STATIC) { hydrate(); startPolling(); }
   });
   if (!document.hidden) startPolling();
 
