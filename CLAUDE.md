@@ -24,6 +24,7 @@
 - **Sponsors 2027:** not confirmed yet. Do **not** list 2026 sponsors as 2027 sponsors.
 - **Qualifier:** a pre-event qualifying competition the weekend before (target Sat–Sun 17–18 April). Only the winner gets a wildcard into the main draw.
 - **PSA status:** the tournament is approved by the PSA (16 Dec 2026). Entries open once the registration fee is paid, and the draw appears after entries close (expected early March 2027).
+- **PSA tournament id (data API):** **13452**. Set as `TOURNAMENT_ID` in `wrangler.jsonc` `vars`; `/api/draw` reads it. The 2026 archive uses its own copy, `2026/draw.json`.
 - **2026 edition, for the archive:** PSA 15K Challenger, 23–27 June 2026, Club de Squash Tres Cantos. Champion: **Leandro Romiglio**. PSA tournament id 12524.
 
 ## Work to do now (phase 1, before Christmas)
@@ -35,7 +36,6 @@
 6. **Tickets.** Show "Tickets on sale soon / Entradas a la venta próximamente". Ticketing goes live around mid-February 2027.
 
 ## Later phases (don't do now)
-- Switch the Worker's `TOURNAMENT_ID` from 12524 to the 2027 PSA id once it appears in the PSA data. Use `/api/tournaments` to find it. Ideally make the id configurable (an env var) so the 2026 archive can still read 12524.
 - Player list (early March), draw and live-draw test (by 9 April), and a daily news, gallery and replays routine during the event (from 16 April).
 - Sponsor logos once Belén (FMSR) confirms the deals, by mid-February.
 - Tournament songs and promo video embeds (March).

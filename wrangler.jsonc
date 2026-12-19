@@ -2,6 +2,10 @@
   "name": "madrid-squash-open",
   "main": "src/index.js",
   "compatibility_date": "2026-05-29",
+  // PSA data-API tournament id for /api/draw (2026 = 12524, 2027 = 13452)
+  "vars": {
+    "TOURNAMENT_ID": "13452"
+  },
   "assets": {
     "directory": "./",
     "binding": "ASSETS",

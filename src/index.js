@@ -7,9 +7,17 @@
 // anything else           → static assets (index.html, images/, etc.)
 //
 // PSA_API_KEY must be set as an encrypted secret in the CF dashboard.
+// TOURNAMENT_ID (PSA data-API tournament id) is a plain var in wrangler.jsonc.
 
 const PSA_BASE = "https://data.psasquashtour.com/api/v1";
-const TOURNAMENT_ID = "12524"; // Madrid Squash Open 2026
+// PSA tournament id used by /api/draw. Set TOURNAMENT_ID in wrangler.jsonc "vars".
+// Known ids: 12524 = Madrid Squash Open 2026, 13452 = Madrid Squash Open 2027.
+// The 2026 archive does not use this: it reads its own copy, /2026/draw.json.
+const DEFAULT_TOURNAMENT_ID = "13452";
+function tournamentId(env) {
+  const id = String((env && env.TOURNAMENT_ID) || DEFAULT_TOURNAMENT_ID).trim();
+  return /^\d+$/.test(id) ? id : DEFAULT_TOURNAMENT_ID;
+}
 
 // === Match slot orientation (top vs bottom of the match box) ===
 // Single-elimination convention: the side a player appears on in the current
@@ -53,7 +61,7 @@ export default {
       return jsonResponse(200, {
         ok: true,
         psa_key_configured: Boolean(env.PSA_API_KEY),
-        tournament_id: TOURNAMENT_ID,
+        tournament_id: tournamentId(env),
         timestamp: new Date().toISOString()
       });
     }
@@ -84,7 +92,7 @@ async function handleDraw(env) {
   }
 
   try {
-    const psaResponse = await fetch(`${PSA_BASE}/tournaments/${TOURNAMENT_ID}`, {
+    const psaResponse = await fetch(`${PSA_BASE}/tournaments/${tournamentId(env)}`, {
       headers: { "X-Api-Key": env.PSA_API_KEY, "Accept": "application/json" },
       cf: { cacheTtl: 60, cacheEverything: true }
     });
