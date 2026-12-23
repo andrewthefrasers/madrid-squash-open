@@ -30,7 +30,7 @@
 .replay-play {
   position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
   width: 58px; height: 58px; border-radius: 50%;
-  background: rgba(0, 27, 45, .72); border: 2px solid rgba(255, 255, 255, .9);
+  background: rgba(var(--navy-rgb, 0,27,45), .72); border: 2px solid rgba(255, 255, 255, .9);
   transition: background .2s var(--ease, ease), transform .2s var(--ease, ease);
 }
 .replay-play::after {
