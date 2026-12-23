@@ -183,14 +183,14 @@
     .scroll-hint::after { content: ""; display: block; width: 1px; height: 40px; background: linear-gradient(var(--muted), transparent); animation: scrollPulse 1.8s infinite; }
 
     /* ======= INFO BAND ======= */
-    #info-band { background: var(--accent); padding: 0; overflow: hidden; }
+    #info-band { background: var(--navy3); padding: 0; overflow: hidden; }
     .info-band-inner { display: flex; align-items: stretch; }
-    .info-band-item { flex: 1; padding: 26px 28px; display: flex; align-items: center; gap: 14px; border-right: 1px solid rgba(29,16,51,.15); }
+    .info-band-item { flex: 1; padding: 26px 28px; display: flex; align-items: center; gap: 14px; border-right: 1px solid rgba(255,255,255,.1); }
     .info-band-item:last-child { border-right: none; }
-    .info-band-icon { width: 38px; height: 38px; background: rgba(29,16,51,.15); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
-    .info-band-icon svg { width: 18px; height: 18px; fill: var(--navy); }
-    .info-band-label { font-size: .65rem; font-family: "Barlow Condensed", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: rgba(29,16,51,.7); display: block; }
-    .info-band-value { font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 1rem; color: var(--navy); }
+    .info-band-icon { width: 38px; height: 38px; background: rgba(255,95,168,.14); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .info-band-icon svg { width: 18px; height: 18px; fill: var(--accent); }
+    .info-band-label { font-size: .65rem; font-family: "Barlow Condensed", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--text); opacity: .75; display: block; }
+    .info-band-value { font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 1rem; color: var(--white); }
 
     /* ======= ABOUT ======= */
     #about { background: var(--navy2); }
@@ -499,7 +499,7 @@
       .lang-btn { font-size: .62rem; padding: 3px 5px; gap: 2px; }
       .lang-flag { font-size: .68rem; }
       .info-band-inner { flex-direction: column; }
-      .info-band-item { border-right: none; border-bottom: 1px solid rgba(29,16,51,.15); }
+      .info-band-item { border-right: none; border-bottom: 1px solid rgba(255,255,255,.1); }
       .ticket-tiers { grid-template-columns: 1fr; max-width: 360px; margin-left: auto; margin-right: auto; }
       .news-grid { grid-template-columns: 1fr; }
       .gallery-grid { grid-template-columns: 1fr 1fr; }
