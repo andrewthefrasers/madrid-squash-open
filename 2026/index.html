@@ -470,7 +470,7 @@
     .footer-psa strong { color: var(--gold); }
 
     /* ======= MOBILE NAV ======= */
-    #mobile-nav { display: none; position: fixed; inset: 0; z-index: 999; background: rgba(0,15,25,.97); backdrop-filter: blur(20px); flex-direction: column; align-items: center; justify-content: center; gap: 6px; }
+    #mobile-nav { display: none; position: fixed; inset: 0; z-index: 1200; background: rgba(0,15,25,.97); backdrop-filter: blur(20px); flex-direction: column; align-items: center; justify-content: safe center; gap: 6px; overflow-y: auto; }
     #mobile-nav.open { display: flex; }
     #mobile-nav a { font-family: "Bebas Neue", sans-serif; font-size: 2.1rem; color: var(--text); letter-spacing: .06em; padding: 7px 0; transition: color .2s; }
     #mobile-nav a:hover { color: var(--gold); }
@@ -493,7 +493,8 @@
       #menu-toggle { display: flex; }
       .nav-logo img { height: 30px; }
       #menu-toggle { padding: 8px 4px; }
-      #lang-toggle { position: fixed; top: 22px; right: 52px; padding: 2px 4px; }
+      #navbar .container { width: 100%; }
+      #lang-toggle { position: static; margin-left: auto; margin-right: 8px; padding: 2px 4px; }
       .lang-btn { font-size: .62rem; padding: 3px 5px; gap: 2px; }
       .lang-flag { font-size: .68rem; }
       .info-band-inner { flex-direction: column; }
