@@ -19,7 +19,7 @@
 - **Category:** PSA Challenger Tour **15K**, men's. It may move up to 18K if sponsors confirm, with the decision due by 16 February 2027. **Show 15K until told otherwise**, and don't mention 18K on the site.
 - **Venue:** Club de Squash Tres Cantos, Tres Cantos (Madrid), with a glass show court. Address: Av. de la Luz, s/n, 28760 Tres Cantos.
   - On the site, call it **"Club de Squash Tres Cantos"**, or **"Tres Cantos (Madrid)"** in running text. **Never use the word "polideportivo"** (Agustín's request, Dec 2026). The street address is fine.
-- **Colours:** the 2027 page uses the violet and orange palette (set in `:root` in `index.html`). The `2026/` archive keeps the 2026 blue. The stylesheets are shared, so use the CSS variables there, not fixed colours.
+- **Colours:** the 2027 page uses the violet and pink palette (set in `:root` in `index.html`). The `2026/` archive keeps the 2026 blue. The stylesheets are shared, so use the CSS variables there, not fixed colours.
 - **Organisers:** Federación Madrileña de Squash y Racketball (FMSR) with Club de Squash Tres Cantos. Tournament director: Andrew Fraser.
 - **Institutional support:** Comunidad de Madrid and Ayuntamiento de Tres Cantos.
 - **Sponsors 2027:** not confirmed yet. Do **not** list 2026 sponsors as 2027 sponsors.
