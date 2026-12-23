@@ -61,7 +61,7 @@
   position: sticky; top: 14px; float: right;
   margin: 14px 14px -3rem 0;
   width: 42px; height: 42px; border: 0; border-radius: 50%;
-  background: rgba(0, 27, 45, .85); color: #fff;
+  background: rgba(var(--navy-rgb, 0,27,45), .85); color: #fff;
   font-size: 1.6rem; line-height: 1; cursor: pointer; z-index: 2;
   transition: background .2s var(--ease, ease);
 }
@@ -106,7 +106,7 @@
 .news-article__body ul { margin: .2rem 0 1.2rem; padding: 0; list-style: none; }
 .news-article__body li {
   padding: .5rem .9rem; margin-bottom: .4rem;
-  background: rgba(0, 168, 232, .08);
+  background: rgba(var(--accent-rgb, 0,168,232), .08);
   border-left: 3px solid var(--accent, #00a8e8);
   border-radius: 0 4px 4px 0;
   font-variant-numeric: tabular-nums;

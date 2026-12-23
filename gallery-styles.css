@@ -25,9 +25,9 @@
 .gal-cell:hover img { transform: scale(1.07); }
 .gal-cell::after {
   content: ""; position: absolute; inset: 0;
-  background: rgba(0, 168, 232, 0); transition: background .3s;
+  background: rgba(var(--accent-rgb, 0,168,232), 0); transition: background .3s;
 }
-.gal-cell:hover::after { background: rgba(0, 168, 232, .25); }
+.gal-cell:hover::after { background: rgba(var(--accent-rgb, 0,168,232), .25); }
 .gal-cell:focus-visible { outline: 3px solid var(--accent, #00a8e8); outline-offset: -3px; }
 
 /* ---- lightbox ---------------------------------------------------------- */
@@ -55,7 +55,7 @@
 }
 .gal-lb__close, .gal-lb__nav {
   position: absolute; z-index: 3; border: 0; cursor: pointer;
-  background: rgba(0, 27, 45, .7); color: #fff;
+  background: rgba(var(--navy-rgb, 0,27,45), .7); color: #fff;
   transition: background .2s var(--ease, ease);
 }
 .gal-lb__close:hover, .gal-lb__nav:hover { background: var(--accent, #00a8e8); color: var(--navy, #001b2d); }
