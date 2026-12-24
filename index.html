@@ -26,8 +26,8 @@
       --navy3:    #40256c;
       --navy4:    #55328c;
       --accent:   #ff5fa8;
-      --gold:     #ffd166;
-      --gold2:    #dcae45;
+      --gold:     #00a8e8;
+      --gold2:    #0089bd;
       --white:    #ffffff;
       --text:     #ebe2f7;
       --muted:    #a893c6;
@@ -64,8 +64,8 @@
     .btn-accent:hover { background: #ff8cc2; box-shadow: 0 8px 32px rgba(255,95,168,.5); }
     .btn-outline { background: transparent; color: var(--white); border: 2px solid rgba(255,255,255,.3); }
     .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
-    .btn-gold { background: var(--gold); color: var(--navy); box-shadow: 0 4px 24px rgba(255,209,102,.25); }
-    .btn-gold:hover { background: #ffe09a; }
+    .btn-gold { background: var(--gold); color: var(--navy); box-shadow: 0 4px 24px rgba(0,168,232,.25); }
+    .btn-gold:hover { background: #1bb5f5; }
 
     /* ======= LANG TOGGLE ======= */
     #lang-toggle {
@@ -272,7 +272,7 @@
     .player-info { min-width: 0; }
     .player-name { font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 1rem; color: var(--white); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .player-country { font-size: .75rem; color: var(--muted); font-family: "Barlow Condensed", sans-serif; }
-    .player-rank { margin-left: auto; font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: .75rem; color: var(--gold); background: rgba(255,209,102,.1); padding: 4px 8px; border-radius: 2px; flex-shrink: 0; font-variant-numeric: tabular-nums; }
+    .player-rank { margin-left: auto; font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: .75rem; color: var(--gold); background: rgba(0,168,232,.1); padding: 4px 8px; border-radius: 2px; flex-shrink: 0; font-variant-numeric: tabular-nums; }
     /* tighter name layout to fit 24 cards in the grid cleanly */
     .player-name { font-size: .95rem; white-space: normal; line-height: 1.2; }
     .player-card { min-height: 66px; align-items: center; }
@@ -281,7 +281,7 @@
     .player-seed.seed-none  { color: var(--muted); font-size: 1.6rem; line-height: 1; } /* "—" */
     .player-seed.seed-wc    { color: var(--gold); font-size: 1.4rem; }            /* confirmed WC */
     .player-seed.seed-wc-tbd{ color: var(--muted); font-size: 1.4rem; }           /* qualifier WC */
-    .player-card.wildcard-confirmed { border-left: 3px solid var(--gold); padding-left: 15px; background: linear-gradient(90deg, rgba(255,209,102,.08), var(--navy2) 60%); }
+    .player-card.wildcard-confirmed { border-left: 3px solid var(--gold); padding-left: 15px; background: linear-gradient(90deg, rgba(0,168,232,.08), var(--navy2) 60%); }
     .player-card.wildcard-tbd { border: 1px dashed rgba(168,147,198,.28); background: rgba(29,16,51,.5); padding: 17px; }
     .player-card.wildcard-tbd .player-name { color: var(--muted); font-style: italic; }
     .player-card.wildcard-tbd .player-rank { color: var(--muted); background: rgba(168,147,198,.08); }
@@ -342,7 +342,7 @@
 
     /* Total games column — bold/prominent; gold when winner */
     .match-score-mini { font-size: 1rem; color: var(--muted); font-variant-numeric: tabular-nums; font-weight: 800; text-align: center; padding: 2px 4px; background: rgba(0,0,0,.25); border-radius: 3px; line-height: 1.2; }
-    .match-player.winner .match-score-mini { color: var(--gold); background: rgba(255,209,102,.15); }
+    .match-player.winner .match-score-mini { color: var(--gold); background: rgba(0,168,232,.15); }
 
     /* Per-game score cells — smaller, muted, tabular */
     .match-game-cell { font-size: .78rem; color: var(--muted); font-variant-numeric: tabular-nums; font-weight: 700; text-align: center; line-height: 1.2; }
