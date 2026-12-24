@@ -24,7 +24,9 @@
 - **Institutional support:** Comunidad de Madrid and Ayuntamiento de Tres Cantos.
 - **Sponsors 2027:** not confirmed yet. Do **not** list 2026 sponsors as 2027 sponsors.
 - **Qualifier:** the Madrid Championship (Campeonato de Madrid), a national closed event on Friday 19 – Sunday 21 February 2027, so that the winner can enter before the PSA deadline. The winner gets a wildcard into the main draw.
-- **PSA status:** the tournament is approved by the PSA (16 Dec 2026). Entries open once the registration fee is paid, and the draw appears after entries close (expected early March 2027).
+- **PSA status:** the tournament is approved by the PSA (16 Dec 2026). Entries open once the registration fee is paid, and the draw appears after entries close.
+- **PSA deadlines:** entries close on Tuesday 2 March 2027 at 12:00 UK time (13:00 Madrid). Withdrawals close the same day at 15:00 UK time (16:00 Madrid).
+- **Wildcards:** three, as at all Challenger events. All three must be named and entered before entries close. One goes to the qualifier winner.
 - **PSA tournament id (data API):** **13452**. Set as `TOURNAMENT_ID` in `wrangler.jsonc` `vars`; `/api/draw` reads it. The 2026 archive uses its own copy, `2026/draw.json`.
 - **2026 edition, for the archive:** PSA 15K Challenger, 23–27 June 2026, Club de Squash Tres Cantos. Champion: **Leandro Romiglio**. PSA tournament id 12524.
 
