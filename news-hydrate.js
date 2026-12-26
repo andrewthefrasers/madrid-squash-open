@@ -11,6 +11,9 @@
  * look identical to the hard-coded cards, into #news-container. Clicking a
  * card opens a full-article overlay. Deep-linkable via #news/<slug>.
  *
+ * Optional "card_layout": "top-right" shows the top of the hero photo on the card
+ * and puts the category label on the right, for photos with a head at top left.
+ *
  * Language: auto-detects EN/ES (reads <html lang>, which setLang() already
  * sets) and re-renders on change. setLang() also calls MSO_setNewsLang().
  * ===========================================================================*/
@@ -122,7 +125,7 @@
       card.setAttribute("tabindex", "0");
       var cat = pick(a, "category");
       var media = a.hero_image
-        ? '<div class="news-img"><img src="' + IMG_BASE + esc(a.hero_image) +
+        ? '<div class="news-img' + (a.card_layout === "top-right" ? " news-img--top-right" : "") + '"><img src="' + IMG_BASE + esc(a.hero_image) +
           '" alt="" class="news-img-inner" loading="lazy">' +
           (cat ? '<span class="news-category">' + esc(cat) + "</span>" : "") + "</div>"
         : '<div class="news-img news-img--placeholder">' +

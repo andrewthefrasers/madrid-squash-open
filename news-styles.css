@@ -13,6 +13,8 @@
    on photos that aren't exactly 16:9). Higher specificity than the base
    .news-img-inner rule, so no index.html change is needed. */
 #news-container .news-img-inner { object-fit: cover; object-position: center; }
+#news-container .news-img--top-right .news-img-inner { object-position: center top; }
+#news-container .news-img--top-right .news-category { left: auto; right: 12px; }
 #news-container .news-card:focus-visible {
   outline: none;
   box-shadow: 0 0 0 3px var(--accent, #00a8e8);
